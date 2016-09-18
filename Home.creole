@@ -1,6 +1,4 @@
-= Welcome to the rs-colors Wiki
-
-== Hacking
+= Hacking
 
 I prefer receiving patches instead of pull requests.
 You can also open an issue and attach a patch.
